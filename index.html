@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arizonia&display=swap" rel="stylesheet">
+    <title>Jogo da Velha</title>
+</head>
+
+<body>
+
+    <h1>Jogo da Velha</h1>
+    <main>
+        <div>
+            <table class="jogo">
+                <tr>
+                    <td class="quadrado" onclick="jogar(this)" data-indice="0"></td>
+                    <td class="quadrado" onclick="jogar(this)" data-indice="1"></td>
+                    <td class="quadrado" onclick="jogar(this)" data-indice="2"></td>
+                </tr>
+                <tr>
+                    <td class="quadrado" onclick="jogar(this)" data-indice="3"></td>
+                    <td class="quadrado" onclick="jogar(this)" data-indice="4"></td>
+                    <td class="quadrado" onclick="jogar(this)" data-indice="5"></td>
+                </tr>
+                <tr>
+                    <td class="quadrado" onclick="jogar(this)" data-indice="6"></td>
+                    <td class="quadrado" onclick="jogar(this)" data-indice="7   "></td>
+                    <td class="quadrado" onclick="jogar(this)" data-indice="8"></td>
+                </tr>
+            </table>
+            <button onclick=resetGame()>Resetar</button>
+            <h2 id="mensagem"></h2>
+        </div>
+        <script src="./script.js"></script>
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- <main>
+        <div class="container">
+            <h1>Jogo da velha</h1>
+
+            <table class="jogo">
+                <tr>
+                    <td class="quadrado" onclick="jogar(this)"></td>
+                    <td class="quadrado" onclick="jogar(this)"></td>
+                    <td class="quadrado" onclick="jogar(this)"></td>
+                </tr>
+                <tr>
+                    <td class="quadrado" onclick="jogar(this)"></td>
+                    <td class="quadrado" onclick="jogar(this)"></td>
+                    <td class="quadrado" onclick="jogar(this)"></td>
+                </tr>
+                <tr>
+                    <td class="quadrado" onclick="jogar(this)"></td>
+                    <td class="quadrado" onclick="jogar(this)"></td>
+                    <td class="quadrado" onclick="jogar(this)"></td>
+                </tr>
+            </table>
+            <h2>Vez de: <span id="vezde"></span></h2>
+        </div>
+    </main> -->
+</body>
+<script src="./script.js"></script>
+
+</html>
